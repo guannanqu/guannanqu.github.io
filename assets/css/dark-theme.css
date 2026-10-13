@@ -277,6 +277,11 @@ html[data-theme="dark"] .author__urls:before {
   border-color: var(--dt-border) transparent;
 }
 
+/* non-link icons (e.g. location) would otherwise stay #000 from .social-icons .fa */
+html[data-theme="dark"] .author__urls .fa-map-marker {
+  color: var(--dt-link);
+}
+
 /* "card" panels on wider screens to match the layered dark look */
 @media screen and (min-width: 64em) {
   html[data-theme="dark"] .sidebar {

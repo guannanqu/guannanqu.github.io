@@ -4,6 +4,33 @@
 #         multi-agent, control, robotics, optimization, power-systems
 #   wrap the author name in **...** to bold it (keep **Guannan Qu**)
 
+- title: "TRAP: Understanding and Mitigating Privacy Memorization in Language Models"
+  authors: "Muhammed Ustaomeroglu, Ziyue Xu, Hanshen Xiao, Peter Cnudde, **Guannan Qu**, Holger R. Roth"
+  venue: "arXiv:2609.32293, 2026"
+  year: 2026
+  highlighted: false
+  tags: [llm, interpretability, optimization]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2609.32293"
+- title: "Learning Fractional-Order Dynamics from a Single Trajectory"
+  authors: "Xiaole Zhang, Ziyi Zhang, Zehao Zhao, Stephen Tu, **Guannan Qu**, Yorie Nakahira, Paul Bogdan"
+  venue: "NeurIPS, 2026"
+  year: 2026
+  highlighted: false
+  tags: [control, theory]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2609.18127"
+- title: "Distributed Truncated Predictive Control for Networked Systems under Uncertainty: Stability and Near-Optimality Guarantee"
+  authors: "Eric Xu, Soummya Kar, **Guannan Qu**"
+  venue: "IEEE Transactions on Automatic Control, 2026"
+  year: 2026
+  highlighted: false
+  tags: [multi-agent, control, theory]
+  links:
+  - text: "link"
+    url: "https://ieeexplore.ieee.org/abstract/document/11713386/"
 - title: "Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control"
   authors: "Chaoyi Pan, Zeji Yi, John Zhang, Zachary Manchester, **Guannan Qu**, Guanya Shi"
   venue: "arXiv:2608.19443, 2026"
@@ -22,18 +49,18 @@
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2608.17928"
-- title: "DeltaMomentum: A Key-Value Based Anisotropic Momentum Update via Delta Rule"
+- title: "Activation-Keyed Momentum: An Anisotropic Momentum Update via the Delta Rule"
   authors: "Euijin Hong, **Guannan Qu**"
-  venue: "arXiv:2608.19491, 2026"
+  venue: "NeurIPS, 2026"
   year: 2026
   highlighted: true
   tags: [llm, optimization]
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2608.19491"
-- title: "Emergent and Subliminal Misalignment Through the Lens of Data-Mediated Transfer"
+- title: "Emergent Misalignment as Data-Mediated Transfer"
   authors: "Baris Askin, Muhammed Ustaomeroglu, Anupam Nayak, Gauri Joshi, **Guannan Qu**, Carlee Joe-Wong"
-  venue: "arXiv:2605.12798, 2026"
+  venue: "NeurIPS, 2026"
   year: 2026
   highlighted: false
   tags: [llm, interpretability]
@@ -107,14 +134,14 @@
     url: "https://openreview.net/pdf?id=dqGWQdFdTC"
 - title: "Multi-Period Sparse Optimization for Proactive Grid Blackout Diagnosis"
   authors: "Qinghua Ma, Reetam Sen Biswas, Denis Osipov, **Guannan Qu**, Soummya Kar, Shimiao Li"
-  venue: "Power Systems Computation Conference, 2026"
+  venue: "Electric Power Systems Research (PSCC 2026), 2027"
   year: 2026
   highlighted: false
   tags: [optimization, power-systems]
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2510.14045"
-- title: "Transformer-Based Scalable Multi-Agent Reinforcement Learning for Networked Systems with Long-Range Interactions"
+- title: "Transformer-Based Multi-Agent Reinforcement Learning for Networked Systems with Long-Range Interactions"
   authors: "Vidur Sinha, Muhammed Ustaomeroglu, **Guannan Qu**"
   venue: "European Control Conference, 2026"
   award: "Best Student Paper Award"
@@ -142,7 +169,7 @@
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2503.04613"
-- title: "Natural Policy Gradient for Average Reward Non-Stationary RL"
+- title: "Natural Policy Gradient for Average Reward Non-Stationary Reinforcement Learning"
   authors: "Neharika Jali, Eshika Pathak, Pranay Sharma, **Guannan Qu**, Gauri Joshi"
   venue: "Transactions on Machine Learning Research (TMLR), 2026"
   year: 2026
@@ -153,8 +180,8 @@
     url: "https://openreview.net/pdf?id=GGZISiwgNt"
 - title: "Physics-Informed RL for Real-World HVAC Controls: Lessons from Imitation to Deployment"
   authors: "Ozan Baris Mulayim, **Guannan Qu**, Kevin J. Kircher, Mario Bergés"
-  venue: "Under review, 2025"
-  year: 2025
+  venue: "Applied Energy, 2026"
+  year: 2026
   highlighted: false
   tags: [control]
   links: []
@@ -169,14 +196,14 @@
     url: "https://arxiv.org/abs/2510.14043"
 - title: "Thinking Beyond Visibility: A Near-Optimal Policy Framework for Locally Interdependent Multi-Agent MDPs"
   authors: "Alex DeWeese, **Guannan Qu**"
-  venue: "Under review, 2025"
+  venue: "arXiv:2506.04215, 2025"
   year: 2025
   highlighted: false
   tags: [reinforcement-learning, multi-agent, theory]
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2506.04215"
-- title: "Stabilizing Linear Systems under Partial Observability: Sample Complexity and Fundamental Limits"
+- title: "Stabilizing LTI Systems under Partial Observability: Sample Complexity and Fundamental Limits"
   authors: "Ziyi Zhang, Yorie Nakahira, **Guannan Qu**"
   venue: "NeurIPS, 2025"
   year: 2025
@@ -222,7 +249,7 @@
   links:
   - text: "link"
     url: "https://doi.org/10.15607/rss.2025.xxi.066"
-- title: "Learning to Stabilize LTI Systems on a Single Trajectory under Stochastic Noise"
+- title: "Learning to Stabilize Unknown LTI Systems on a Single Trajectory under Stochastic Noise"
   authors: "Ziyi Zhang, Yorie Nakahira, **Guannan Qu**"
   venue: "UAI, 2025"
   year: 2025
@@ -415,7 +442,7 @@
   links:
   - text: "link"
     url: "https://doi.org/10.23919/acc53348.2022.9867476"
-- title: "Robustness and Consistency in Linear Quadratic Control with Predictions"
+- title: "Robustness and Consistency in Linear Quadratic Control with Untrusted Predictions"
   authors: "Tongxin Li, Ruixiao Yang, **Guannan Qu**, Guanya Shi, Chenkai Yu, Adam Wierman, Steven Low"
   venue: "ACM SIGMETRICS, 2022"
   year: 2022
@@ -443,7 +470,7 @@
   links:
   - text: "link"
     url: "https://doi.org/10.1109/tsg.2022.3154718"
-- title: "Scalable Reinforcement Learning of Multi-Agent Networked Systems"
+- title: "Scalable Reinforcement Learning for Multiagent Networked Systems"
   authors: "**Guannan Qu**, Adam Wierman, Na Li"
   venue: "Operations Research, 2022"
   year: 2022
@@ -516,7 +543,7 @@
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2006.06626"
-- title: "Semi-Global Exponential Stability of Primal-Dual Gradient Dynamics for Constrained Convex Optimization"
+- title: "Semi-Global Exponential Stability of Augmented Primal-Dual Gradient Dynamics for Constrained Convex Optimization"
   authors: "Yujie Tang, **Guannan Qu**, Na Li"
   venue: "Systems & Control Letters, 2020"
   year: 2020
