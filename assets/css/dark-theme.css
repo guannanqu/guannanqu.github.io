@@ -71,7 +71,7 @@ html[data-theme="dark"] .theme-toggle .theme-toggle__sun {
 }
 
 /* --------------------------------------------------------------------------
-   Grouped "special project" nav items (RET, Structure-Exploiting ML)
+   Grouped "special project" nav items (RET + "More" -> /projects/)
    -------------------------------------------------------------------------- */
 
 /* small uppercase label that introduces the project group, with a divider */
@@ -95,6 +95,22 @@ html[data-theme="dark"] .theme-toggle .theme-toggle__sun {
 
 .greedy-nav .masthead__menu-item--project a:before {
   background: #8b1a1a;
+}
+
+/* "More" link to the projects listing page: small, muted text link */
+.greedy-nav .visible-links .masthead__menu-item--more a {
+  font-size: 0.8em;
+  font-weight: 400;
+  color: #6b7280;
+}
+
+/* chevron drawn with a text glyph so it does not depend on the icon font */
+.greedy-nav .masthead__menu-item--more a:after {
+  content: "\00a0\203A";
+}
+
+.greedy-nav .visible-links .masthead__menu-item--more a:hover {
+  color: #8b1a1a;
 }
 
 /* dropdown (overflow) variant */
@@ -241,6 +257,14 @@ html[data-theme="dark"] .masthead__menu-item--project a {
 
 html[data-theme="dark"] .greedy-nav .masthead__menu-item--project a:before {
   background: var(--dt-gold);
+}
+
+html[data-theme="dark"] .greedy-nav .visible-links .masthead__menu-item--more a {
+  color: var(--dt-muted);
+}
+
+html[data-theme="dark"] .greedy-nav .visible-links .masthead__menu-item--more a:hover {
+  color: var(--dt-gold);
 }
 
 html[data-theme="dark"] .theme-toggle {

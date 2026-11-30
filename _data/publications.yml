@@ -4,6 +4,57 @@
 #         multi-agent, control, robotics, optimization, power-systems
 #   wrap the author name in **...** to bold it (keep **Guannan Qu**)
 
+- title: "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory"
+  authors: "Muhammed Ustaomeroglu, **Guannan Qu**"
+  venue: "arXiv:2611.37159, 2026"
+  year: 2026
+  highlighted: true
+  tags: [llm, interpretability]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2611.37159"
+  - text: "project website"
+    url: "https://ustaomeroglu.github.io/RET/reward-hacking.html"
+- title: "Creating Power Flexibility in Datacenters via Query Routing"
+  authors: "Shivam Patel, Bingqing Chen, Jared Fernandez, **Guannan Qu**, Gauri Joshi"
+  venue: "arXiv:2611.05148, 2026"
+  year: 2026
+  highlighted: false
+  tags: [llm, optimization, power-systems]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2611.05148"
+- title: "SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance"
+  authors: "Zeji Yi, Guanqi He, Xiaofeng Guo, **Guannan Qu**, Pieter Abbeel, Yan Duan, Karen Liu, Guanya Shi"
+  venue: "arXiv:2610.25711, 2026"
+  year: 2026
+  highlighted: false
+  tags: [diffusion, reinforcement-learning, robotics]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2610.25711"
+  - text: "project website"
+    url: "https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/"
+- title: "HilbertGen-3D: Hilbert-Multifractal Conditioning for Topology-Aware 3D Generation"
+  authors: "Ziyi Zhang, Shixuan Li, Yorie Nakahira, Paul Bogdan, **Guannan Qu**"
+  venue: "arXiv:2610.22720, 2026"
+  year: 2026
+  highlighted: false
+  tags: [diffusion]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2610.22720"
+- title: "When Do Discrete Actions Make Good Continuous Controllers?"
+  authors: "Zeji Yi, Soham Dasgupta, Xinyang Zhang, Koushil Sreenath, **Guannan Qu**, Xi Chen, Max Simchowitz, Guanya Shi"
+  venue: "arXiv:2610.20429, 2026"
+  year: 2026
+  highlighted: false
+  tags: [robotics, control]
+  links:
+  - text: "link"
+    url: "https://arxiv.org/abs/2610.20429"
+  - text: "project website"
+    url: "https://iscoyizj.github.io/discrete-action-website/"
 - title: "TRAP: Understanding and Mitigating Privacy Memorization in Language Models"
   authors: "Muhammed Ustaomeroglu, Ziyue Xu, Hanshen Xiao, Peter Cnudde, **Guannan Qu**, Holger R. Roth"
   venue: "arXiv:2609.32293, 2026"
@@ -58,6 +109,8 @@
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2608.19491"
+  - text: "project website"
+    url: "https://euijinh.github.io/posts/2026/ak-momentum/"
 - title: "Emergent Misalignment as Data-Mediated Transfer"
   authors: "Baris Askin, Muhammed Ustaomeroglu, Anupam Nayak, Gauri Joshi, **Guannan Qu**, Carlee Joe-Wong"
   venue: "NeurIPS, 2026"
@@ -76,7 +129,7 @@
   links:
   - text: "link"
     url: "https://arxiv.org/abs/2605.10909"
-- title: "Towards Effective Theory of LLMs: A Representation Learning Approach"
+- title: "Understanding, Predicting, and Steering LLM Behavior via Representational Effective Theory"
   authors: "Muhammed Ustaomeroglu, **Guannan Qu**"
   venue: "arXiv:2605.09294, 2026"
   year: 2026
@@ -86,7 +139,7 @@
   - text: "link"
     url: "https://arxiv.org/abs/2605.09294"
   - text: "project website"
-    url: "/ret/"
+    url: "https://ustaomeroglu.github.io/RET/"
 - title: "UAVGENT: A Language-Guided Distributed Control Framework"
   authors: "Ziyi Zhang, Xiyu Deng, **Guannan Qu**, Yorie Nakahira"
   venue: "arXiv:2602.13212, 2026"
@@ -185,6 +238,22 @@
   highlighted: false
   tags: [control]
   links: []
+- title: "Sampling-based Methods for Optimal Control: Theory, Algorithms, and Applications"
+  authors: "Chaoyi Pan, Zeji Yi, Guanya Shi, **Guannan Qu**"
+  venue: "IEEE Conference on Decision and Control (CDC), 2025"
+  year: 2025
+  highlighted: false
+  tags: [control, optimization, robotics]
+  links: []
+- title: "Structure-Exploiting Reinforcement Learning for Networked Systems"
+  authors: "**Guannan Qu**"
+  venue: "American Control Conference (ACC), 2025"
+  year: 2025
+  highlighted: false
+  tags: [reinforcement-learning, multi-agent, control]
+  links:
+  - text: "project website"
+    url: "/structure_exploiting_rl/"
 - title: "Cyber-Resilient System Identification for Power Grid through Bayesian Integration"
   authors: "Shimiao Li, **Guannan Qu**, Bryan Hooi, Vyas Sekar, Soummya Kar, Larry Pileggi"
   venue: "arXiv:2510.14043, 2025"

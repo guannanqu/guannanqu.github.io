@@ -1,0 +1,39 @@
+# Project listing page (/projects/). Each entry renders as a card, in order.
+# Fields:
+#   title:    project name (required)
+#   subtitle: one-line tagline (optional)
+#   url:      project website; internal paths like /structure_exploiting_rl/ or full https:// URLs
+#   summary:  short description (optional, Markdown allowed)
+#   funding:  funding / sponsor note (optional, Markdown allowed)
+#   image:    filename under /images/ (optional)
+
+- title: "Representational Effective Theory (RET)"
+  subtitle: "Scalable Interpretability, Oversight, and Control of AI Agents"
+  url: https://ustaomeroglu.github.io/RET/
+  image: ret-emblem.jpg
+  summary: >-
+    A dynamical-systems view of LLMs: we learn low-dimensional macrostates and
+    their dynamics from a model's hidden-state trajectories, and use them to
+    understand, predict, monitor, and steer LLM behavior — including detecting
+    and mitigating reward hacking in self-improving models.
+
+- title: "Activation-Keyed Momentum (AK-Momentum)"
+  subtitle: "Rethinking momentum as an activation-keyed associative memory"
+  url: https://euijinh.github.io/posts/2026/ak-momentum/
+  image: ak-momentum.jpg
+  summary: >-
+    Treats the optimizer's momentum buffer as an associative memory from input
+    activations to output-side errors, updated with the delta rule. This gives
+    direction-dependent forgetting and implicit input-side preconditioning;
+    AK-AdamW reaches matched validation loss in 13–41% fewer steps than AdamW
+    in LLM pretraining (67M–1B).
+
+- title: "Structure-Exploiting Reinforcement Learning"
+  subtitle: "Scalable, stable, and safe multi-agent RL for large-scale networked systems"
+  url: /structure_exploiting_rl/
+  image: structure.png
+  summary: >-
+    Exploiting network structure, time-varying interactions, symmetry, and
+    physics-based models to make multi-agent RL scale to power grids, robot
+    teams, and queueing systems.
+  funding: "Funded by an [NSF CAREER Award](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2339112&HistoricalAwards=false)."

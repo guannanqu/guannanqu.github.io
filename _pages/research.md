@@ -63,7 +63,7 @@ author_profile: true
 
 While LLMs have show impressive capabilities, the internal mechanisms that give rise to such capabilities are still largely a mystery. Fascinated by such mystery, our group has been developing new interpretability tools and algorithms towards better scientific understandings of internal mechanisms of LLMs.
 
-- Muhammed Ustaomeroglu, Guannan Qu, [Towards Effective Theory of LLMs: A Representation Learning Approach](https://arxiv.org/abs/2605.09294), arXiv preprint arXiv:2605.09294, 2026. ([project website](/ret/))
+- Muhammed Ustaomeroglu, Guannan Qu, [Understanding, Predicting, and Steering LLM Behavior via Representational Effective Theory](https://arxiv.org/abs/2605.09294), arXiv preprint arXiv:2605.09294, 2026. ([project website](https://ustaomeroglu.github.io/RET/))
 - Baris Askin, Muhammed Ustaomeroglu, Anupam Nayak, Gauri Joshi, Guannan Qu, Carlee Joe-Wong, [Emergent and Subliminal Misalignment Through the Lens of Data-Mediated Transfer](https://arxiv.org/abs/2605.12798), arXiv preprint arXiv:2605.12798, 2026.
 - Muhammed Ustaomeroglu, Guannan Qu, [BLOCK-EM: Preventing Emergent Misalignment by Blocking Causal Features](https://arxiv.org/abs/2602.00767), ICML 2026.
 - Muhammed Ustaomeroglu, Baris Askin, Gauri Joshi, Carlee Joe-Wong, Guannan Qu, [Internal Planning in Language Models: Characterizing Horizon and Branch Awareness](https://openreview.net/pdf?id=dqGWQdFdTC), ICLR 2026.

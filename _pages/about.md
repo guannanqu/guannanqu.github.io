@@ -10,7 +10,7 @@ redirect_from:
 <span style="font-size:1.2em;">**Guannan Qu**</span>  
 
 
-I am broadly interested in machine learning, decision making, and control. My recent interest focuses on developing *fundamental principles and scientific understandings of GenAI* for interpretability, safety, and scalability. For a taste of this line of work, see [here](/ret/). I have also been interested in the interplay between learning and control, developing theories that make machine learning applicable in control of real-world large scale engineering systems. See [here](/structure_exploiting_rl/) for example projects. 
+I am broadly interested in machine learning, decision making, and control. My recent interest focuses on developing *fundamental principles and scientific understandings of GenAI* for interpretability, safety, and scalability. For a taste of this line of work, see [here](https://ustaomeroglu.github.io/RET/). I have also been interested in the interplay between learning and control, developing theories that make machine learning applicable in control of real-world large scale engineering systems. See [here](/structure_exploiting_rl/) for example projects. 
 
 My work has been supported by multiple NSF grants, Air Force Office of Scientific Research, Amazon, Jane Street, C3 AI Institute, MFI, PITA (through a Bosch collaboration), Cylab, among others. My work has been recognized with an CAREER Award, AFOSR YIP, and multiple best (student) paper awards or finalists, including ECC 2026, ICRA 2025, AAAI 2025 Workshop on Multi-Agent AI in the Real World, IEEE Transactions on Smart Grid, among others.
 
@@ -52,8 +52,12 @@ My CV can be found [here](https://drive.google.com/file/d/192wcvLPl9j6o95qUweFfs
 
 <table class="updates-table" style="width:100%; border-collapse:collapse; font-size:1em; line-height:1.45;">
   <tr>
+    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Nov 2026</td>
+    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span><a href="https://arxiv.org/abs/2611.37159">Paper</a> on <strong>proactive monitoring and mitigation of reward hacking</strong> in recursively improving AI, using our Representational Effective Theory (RET) to detect, localize, and steer away from reward hacking; see the <a href="https://ustaomeroglu.github.io/RET/reward-hacking.html">project website</a>.</td>
+  </tr>
+  <tr>
     <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Sept 2026</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span><a href="https://arxiv.org/abs/2605.09294">Paper</a> on <strong>Effective Theory of LLMs</strong>, proposing a dynamical system perspective of LLM; see the <a href="/ret/">project website</a> for details and demos.</td>
+    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span><a href="https://arxiv.org/abs/2605.09294">Paper</a> on <strong>Representational Effective Theory (RET)</strong> of LLMs, proposing a dynamical system perspective of LLM; see the <a href="https://ustaomeroglu.github.io/RET/">project website</a> for details and demos.</td>
   </tr>
   <tr>
     <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2026</td>
@@ -61,7 +65,7 @@ My CV can be found [here](https://drive.google.com/file/d/192wcvLPl9j6o95qUweFfs
   </tr>
   <tr>
     <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2026</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span><a href="https://arxiv.org/pdf/2608.19491">Paper</a> on <strong>Activation-Keyed Momentum</strong>, a redesign of the momemtum used in common optimizers to cope with anisotropic features.  </td>
+    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span><a href="https://arxiv.org/pdf/2608.19491">Paper</a> on <strong>Activation-Keyed Momentum</strong>, a redesign of the momentum used in common optimizers to cope with anisotropic features.  </td>
   </tr>
   <tr>
     <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2026</td>
@@ -108,48 +112,48 @@ My CV can be found [here](https://drive.google.com/file/d/192wcvLPl9j6o95qUweFfs
     <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Jan 2026</td>
     <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span>New ICLR 2026 papers on <a href="https://arxiv.org/abs/2509.25260">internal planning in LLMs</a>, <a href="https://arxiv.org/pdf/2512.01809">generative control</a>, and <a href="https://arxiv.org/abs/2601.02499">Riemannian diffusion</a>.</td>
   </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Dec 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-talk">Talk</span>Gave a tutorial at CDC on sampling-based control.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Dec 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span>New NeurIPS 2025 papers on <a href="https://openreview.net/forum?id=CTsdZ3j6dR">mean-field MARL</a> (<strong>Spotlight</strong>) and <a href="https://arxiv.org/pdf/2503.16756">stabilizing linear systems</a>.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-grant">Grant</span>Received a new NSF grant on sampling-based control.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-grant">Grant</span>Received a new PITA grant.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Jul 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span>New ICML 2025 paper on <a href="https://arxiv.org/pdf/2506.06179?">theoretical study of (hyper) self-attention</a>.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">May 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span><a href="https://arxiv.org/abs/2409.15610">Dial-MPC</a> selected as a <strong>Best Paper Finalist</strong> at ICRA 2025.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Feb 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span>Best Paper Award at the <a href="https://sites.google.com/view/marw-ai-agents">AAAI 2025 Workshop on Multi-Agent AI in the Real World</a>.</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Feb 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span>Group members received multiple fellowships: Zeji Yi (CMU Wei Shen and Xuehong Zhang Presidential Fellowship), Alex DeWeese (David H. Barakat and LaVerne Owen-Barakat College of Engineering Dean's Fellowship), and Chaoyi Pan (Hsu Chang Memorial Fellowship in Electrical &amp; Computer Engineering).</td>
-  </tr>
-  <tr>
-    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Jan 2025</td>
-    <td style="padding:0.2rem 0;"><span class="update-tag tag-service">Service</span>Co-organized the <a href="https://sites.harvard.edu/nsf-rl-workshop/schedule/">NSF Workshop on Reinforcement Learning</a>.</td>
-  </tr>
 </table>
 
 <details>
-  <summary><strong>Past updates (2024 and earlier)</strong></summary>
+  <summary><strong>Past updates (2025 and earlier)</strong></summary>
 
   <table class="updates-table" style="width:100%; border-collapse:collapse; font-size:1em; line-height:1.45; margin-top:0.35rem;">
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Dec 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-talk">Talk</span>Gave a tutorial at CDC on sampling-based control.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Dec 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span>New NeurIPS 2025 papers on <a href="https://openreview.net/forum?id=CTsdZ3j6dR">mean-field MARL</a> (<strong>Spotlight</strong>) and <a href="https://arxiv.org/pdf/2503.16756">stabilizing linear systems</a>.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-grant">Grant</span>Received a new NSF grant on sampling-based control.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Aug 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-grant">Grant</span>Received a new PITA grant.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Jul 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span>New ICML 2025 paper on <a href="https://arxiv.org/pdf/2506.06179?">theoretical study of (hyper) self-attention</a>.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">May 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span><a href="https://arxiv.org/abs/2409.15610">Dial-MPC</a> selected as a <strong>Best Paper Finalist</strong> at ICRA 2025.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Feb 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span>Best Paper Award at the <a href="https://sites.google.com/view/marw-ai-agents">AAAI 2025 Workshop on Multi-Agent AI in the Real World</a>.</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Feb 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span>Group members received multiple fellowships: Zeji Yi (CMU Wei Shen and Xuehong Zhang Presidential Fellowship), Alex DeWeese (David H. Barakat and LaVerne Owen-Barakat College of Engineering Dean's Fellowship), and Chaoyi Pan (Hsu Chang Memorial Fellowship in Electrical &amp; Computer Engineering).</td>
+    </tr>
+    <tr>
+      <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Jan 2025</td>
+      <td style="padding:0.2rem 0;"><span class="update-tag tag-service">Service</span>Co-organized the <a href="https://sites.harvard.edu/nsf-rl-workshop/schedule/">NSF Workshop on Reinforcement Learning</a>.</td>
+    </tr>
     <tr>
       <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">2024</td>
       <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span>Student Alex DeWeese received the Leo Finzi Memorial Fellowship in Electrical &amp; Computer Engineering.</td>

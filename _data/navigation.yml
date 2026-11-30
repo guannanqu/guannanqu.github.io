@@ -13,14 +13,17 @@ main:
     url: /talks/
 
   # Special project pages, grouped together at the end of the menu
-  - title: "RET"
-    url: /ret/
+  # RET: links straight to the student-hosted site
+  - title: "AI Interpretability & Control"
+    url: https://ustaomeroglu.github.io/RET/
     project: true
     group_label: "Projects"
 
-  - title: "Structure-Exploiting RL"
-    url: /structure_exploiting_rl/
-    project: true
+  # "More" links to the full project listing page (_pages/projects.md,
+  # driven by _data/projects.yml)
+  - title: "More"
+    url: /projects/
+    more: true
     
         
   #- title: "Blog Posts"

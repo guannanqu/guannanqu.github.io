@@ -20,7 +20,7 @@
             {% if link.group_label %}
               <li class="masthead__menu-item masthead__group-label" aria-hidden="true">{{ link.group_label }}</li>
             {% endif %}
-            <li class="masthead__menu-item{% if link.project %} masthead__menu-item--project{% endif %}"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item{% if link.project %} masthead__menu-item--project{% endif %}{% if link.more %} masthead__menu-item--more{% endif %}"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
