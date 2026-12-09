@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuron Gate Attractor: How Gradient Drives the Formation and Representation of Neurons in One Layer?</title>
+<meta name="claude:search" content="An interactive explainer for a research paper on how gradient descent shapes the neurons of a ReLU layer. Live in-browser training simulations show neurons climbing a demand potential to gate attractors, condensing into duplicates, mixing directions, and bending the hidden representation into a ring. Visitors play, pause and turn knobs on each demo, like an explorable explanation or a distill-style article.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="hero band" id="top">
+  <nav class="nav">
+    <a class="mark" href="#top">Gate attractors</a>
+    <div class="links">
+      <a href="#overview">Overview</a>
+      <a href="#mechanism">Mechanism</a>
+      <a href="#diversity">Diversity</a>
+      <a href="#purity">Purity</a>
+      <a href="#geometry">Geometry</a>
+    </div>
+  </nav>
+  <div class="intro">
+    <h1>Neuron Gate Attractor: How Gradient Drives the Formation and Representation of Neurons in One Layer?</h1>
+    <p class="tldr"><b>TL;DR</b> We introduce and study <em>gate attractors</em>, fixed points that neurons converge to, driven by the gradient, and use them to study the diversity, purity and representation of neurons in one layer.</p>
+    <p class="byline">Guannan Qu · Carnegie Mellon University</p>
+  </div>
+
+  <div class="teasers" id="overview">
+    <article class="tv" id="tvA">
+      <p class="kick">(a) Core idea</p>
+      <h2>Gate attractors: why do neurons settle where they do?</h2>
+      <div class="screen"><canvas aria-label="Three neurons' gates turning in the plane and settling on a dashed gate attractor"></canvas></div>
+      <div class="vbar"><button class="play" aria-label="Pause"></button><div class="track"><i></i></div><span class="clock">step 0</span></div>
+      <p class="leg"><span><i class="sw dot pos"></i>demand &gt; 0</span><span><i class="sw dot neg"></i>demand &lt; 0</span><span><i class="sw ink"></i>neuron gate</span><span><i class="sw dash star"></i>gate attractor</span></p>
+      <p class="ans"><b>They climb to a gate attractor.</b> A ReLU neuron is on in one half of the plane; the arrow marks that side. The gate turns to take in more positive demand and less negative, climbing a potential until it sits on a peak.</p>
+      <a class="more" href="#mechanism">The mechanism →</a>
+    </article>
+    <article class="tv" id="tvB">
+      <p class="kick">(b) Finding 1</p>
+      <h2>Why are neurons diverse, and yet duplicated?</h2>
+      <div class="screen"><canvas aria-label="Twenty-four neuron gates splitting into three bundles, one on each of three gate attractors"></canvas></div>
+      <div class="vbar"><button class="play" aria-label="Pause"></button><div class="track"><i></i></div><span class="clock">step 0</span></div>
+      <p class="leg"><span><i class="sw dash"></i>three attractors of one demand</span><span><i class="sw grey"></i>neuron, coloured as it nears one</span></p>
+      <p class="ans"><b>One demand has multiple attractors.</b> Neurons spread across them, so the layer stays diverse. But neurons that reach the same attractor end with the same gate: near-duplicates.</p>
+      <a class="more" href="#diversity">Finding 1 →</a>
+    </article>
+    <article class="tv" id="tvC">
+      <p class="kick">(c) Finding 2</p>
+      <h2>Why do neurons mix directions they could keep apart?</h2>
+      <div class="screen"><canvas aria-label="Forty neuron gates converging on one tilted attractor, between a vertical and a horizontal dotted attractor"></canvas></div>
+      <div class="vbar"><button class="play" aria-label="Pause"></button><div class="track"><i></i></div><span class="clock">step 0</span></div>
+      <p class="leg"><span><i class="sw dot2 c1"></i>attractor of the x<sub>1</sub> ramp alone</span><span><i class="sw dot2 c2"></i>of the −x<sub>2</sub> ramp alone</span><span><i class="sw dash star"></i>attractor of their sum</span></p>
+      <p class="ans"><b>The attractor itself is mixed.</b> The target is a ramp along x<sub>1</sub> plus a ramp along −x<sub>2</sub>. Each alone has an attractor along its own axis, but their sum has a single attractor leaning between them. Nearly every neuron goes there, and hence mixes the two directions (it is polysemantic).</p>
+      <a class="more" href="#purity">Finding 2 →</a>
+    </article>
+    <article class="tv wide" id="tvD">
+      <p class="kick">(d) Finding 3</p>
+      <h2>Why is one representation straight and another a ring?</h2>
+      <div class="screen"><canvas aria-label="Hidden-layer representation of a curve for two targets: one flattens toward a line, the other opens into a ring"></canvas></div>
+      <div class="vbar"><button class="play" aria-label="Pause"></button><div class="track"><i></i></div><span class="clock">step 0</span></div>
+      <p class="leg"><span><i class="sw tgrad"></i>h(t) in its top two principal components, coloured by t</span></p>
+      <p class="ans"><b>The target picks the attractors, and the attractors shape the representation.</b> Same input curve, two targets. A monotone target pulls neurons to one-sided ramps and h(t) stays nearly straight; a periodic one pulls them to windows, which bend it into a ring.</p>
+      <a class="more" href="#geometry">Finding 3 →</a>
+    </article>
+  </div>
+  <p class="setnote">(a)–(c): neurons in the plane climbing a fixed demand, 24 in (a)–(b) and 40 in (c), as in the paper's teaser. (d): a one-hidden-layer network with 32 neurons, trained by gradient descent on inputs near a 324° arc in R<sup>16</sup>.</p>
+</header>
+
+<section class="band" id="mechanism">
+  <div class="cols mech">
+    <div class="prose">
+      <h2>Every neuron climbs a potential set by its demand</h2>
+      <p>A ReLU neuron \(h(x)=\mathrm{ReLU}(w^\top x+b)\) is on where \(w^\top x+b>0\). This <em>gate</em> depends only on the direction \(u=(w,b)/\|(w,b)\|\). Backpropagation asks the neuron for its <strong>demand</strong> \(d(x)=-\partial\ell/\partial h(x)\) on each sample, and weighting it by the data gives the <strong>neuron demand potential</strong></p>
+      <div class="eq">\[\phi(u)=\mathbb E\big[d(x)\,\mathrm{ReLU}(u^\top\bar x)\big],\qquad \bar x=(x,1).\]</div>
+      <p>With the demand held fixed, gradient descent moves \(u\) uphill on \(\phi\), so the gate turns to take in more positive demand and less negative demand.</p>
+    </div>
+    <div class="aside">
+      <div class="defn">
+        <p class="dlabel">Definition · gate attractor</p>
+        <p>A <strong>gate attractor</strong> is a strict local maximum \(u^\star\) of the potential with positive value \(\lambda=\phi(u^\star)>0\). It is a self-consistent gate: the demand-weighted sum of the samples it admits points back along the gate,</p>
+        <div class="eq">\[F(u^\star)=\sum_{i:\,u^{\star\top}\bar x_i>0} q_i\,\bar x_i=\lambda\,u^\star,\qquad q_i=p_i\,d(x_i).\]</div>
+      </div>
+      <p class="after">In a network with one hidden layer, \(d_j=v_j\,e(x)\) with \(e=y-f\) the residual: neurons with \(v_j>0\) climb \(\phi_e\), and those with \(v_j<0\) climb \(-\phi_e\). The residual changes as the network learns, so the attractors move. Training runs in three phases, shown below.</p>
+    </div>
+  </div>
+
+  <div class="demo pg" id="pg">
+    <div class="dhead">
+      <h3>Playground: a one-hidden-layer network on 1-D inputs</h3>
+      <p>Input \(x\in\mathbb R\), 16 ReLU neurons, the paper's two-bump target on 61 samples, full-batch gradient descent for 6,000 steps. Pick a phase to watch the demand, the two potentials and the neurons change together.</p>
+    </div>
+    <div class="pgrid">
+      <div class="pfigs">
+        <div class="fig pf-fun"><canvas id="pgFun"></canvas></div>
+        <div class="fig pf-dem"><canvas id="pgDem"></canvas></div>
+        <div class="fig pf-pot"><canvas id="pgPotP"></canvas></div>
+        <div class="fig pf-pot last"><canvas id="pgPotM"></canvas></div>
+        <div class="scrub">
+          <input type="range" id="pgT" min="0" max="1000" value="0" aria-label="Training step (log scale)">
+          <span class="clock" id="pgClock">step 0</span>
+        </div>
+        <p class="key"><span><i class="k-star">★</i>gate attractor (a peak)</span><span><i class="k-pos">▶</i><i class="k-neg">◀</i>neuron, pointing to the side where it is on (red: \(v&gt;0\), blue: \(v&lt;0\))</span><span><i class="k-ink">▶</i>captured neuron (within 3° of a star)</span><span><i class="kl"></i>potential of gates on for \(x&gt;c\)</span><span><i class="kl dash"></i>on for \(x&lt;c\)</span></p>
+      </div>
+      <div class="pside">
+        <div class="phases" role="group" aria-label="Training phase">
+          <button class="phase" data-k="0"><b>Phase 1 · Readout</b><span>steps 0–100</span><em>The output weights fit what they can with the random initial neurons. The demand that is left is what those neurons cannot fit, and from then on it is a function of the gates.</em></button>
+          <button class="phase" data-k="1"><b>Phase 2 · Capture</b><span>steps 100–3,000</span><em>The potentials now drift slowly. Neurons climb to the stars and are captured; neurons on the same star become duplicates and ride it as it moves.</em></button>
+          <button class="phase" data-k="2"><b>Phase 3 · Marginality</b><span>steps 3,000–6,000</span><em>The target is nearly fitted and the demand collapses (watch the zoom). The attractors flatten, so they move easily and pull weakly.</em></button>
+        </div>
+        <div class="controls">
+          <button id="pgAll" class="btn">Play all 6,000 steps</button>
+          <button id="pgPause" class="btn">Pause</button>
+        </div>
+        <div class="stats" id="pgStats"></div>
+        <ul class="how">
+          <li>The panels share one horizontal axis: a neuron's kink in the top panel sits above its marker on the potential.</li>
+          <li>Hover any panel to highlight the nearest neuron in all of them. Drag the slider to scrub through training.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="diversity">
+  <div class="fhead">
+    <span class="tag">Finding 1</span>
+    <h2>Multiple attractors keep a layer diverse, and neurons that share one become copies</h2>
+    <p>The demand, not the width, sets the attractors. A wider layer adds neurons but not attractors, so the extra neurons become copies: the median occupied attractor holds 1.0 neuron at width 8 and 4.2 at width 128.</p>
+  </div>
+  <div class="controls wide">
+    <button class="btn primary" id="f1Play">Pause</button>
+    <button class="btn" id="f1Restart">Restart</button>
+    <label class="sel">Width <select id="f1Width"><option>8</option><option>16</option><option selected>32</option><option>64</option><option>128</option></select></label>
+    <label class="sel">Target <select id="f1Target"><option value="bumps">Two bumps (paper)</option><option value="sine">Sine</option><option value="zigzag">Zigzag</option><option value="hat">Single hat</option></select></label>
+    <label class="sel">Seed <select id="f1Seed"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+    <span class="clock" id="f1Clock">step 0</span>
+  </div>
+  <div class="grid f1">
+    <figure class="panel"><figcaption>Landscape for neurons with \(v_j&gt;0\): \(+\phi_e\)</figcaption><div class="fig"><canvas id="f1PotP"></canvas></div></figure>
+    <figure class="panel"><figcaption>Landscape for neurons with \(v_j&lt;0\): \(-\phi_e\)</figcaption><div class="fig"><canvas id="f1PotM"></canvas></div></figure>
+    <p class="key span"><span><i class="k-star">★</i>gate attractor (a peak)</span><span><i class="k-pos">▶</i><i class="k-neg">◀</i>neuron, pointing to the side where it is on (red: \(v&gt;0\), blue: \(v&lt;0\))</span><span><i class="k-ink">▶</i>captured neuron (within 3° of a star)</span><span><i class="kl"></i>potential of gates on for \(x&gt;c\)</span><span><i class="kl dash"></i>on for \(x&lt;c\)</span></p>
+    <figure class="panel"><figcaption>Each neuron's output \(v_j\,\mathrm{ReLU}(w_jx+b_j)\)</figcaption><div class="fig"><canvas id="f1Out"></canvas></div>
+      <p class="key"><span><i class="kl wide"></i>target</span><span><i class="kl ink"></i>network</span><span><i class="kl c3"></i>neuron, coloured by its attractor</span><span><i class="kl faint"></i>not yet captured</span></p></figure>
+    <figure class="panel"><figcaption>Neurons per occupied attractor</figcaption><div class="fig"><canvas id="f1Occ"></canvas></div>
+      <p class="key"><span><i class="kd"></i>one neuron</span><span><i class="k-pos">▸</i><i class="k-neg">◂</i>attractor's facing and sign</span><span>number below: its threshold \(c\)</span></p></figure>
+  </div>
+  <div class="stats" id="f1Stats"></div>
+  <div class="cols notes">
+    <div>
+      <h3>How to use it</h3>
+      <ul class="how">
+        <li>Watch the triangles climb to the stars.</li>
+        <li>Raise the width to 128: the stars stay put, and each collects more neurons.</li>
+        <li>Copies on one star draw in one colour and overlap as one line.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Why one demand has multiple peaks</h3>
+      <p>When the demand forms groups, a gate around one group is self-consistent: the other groups lie on its off side and never enter the sum. So each group, and some combinations of groups, gives its own attractor. In 1-D the attractors have a closed form, so the stars are exact.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="purity">
+  <div class="fhead">
+    <span class="tag">Finding 2</span>
+    <h2>Attractors find the low-dimensional span of the data, but mix its directions</h2>
+    <p>If the demand depends on the input only through a few directions, every attractor lies in their span, and neurons rotate into it. Inside the span, an attractor is pure only if every other component has zero mean slope. Any mean slope tilts every attractor toward its component, even when the layer has room for each one separately.</p>
+  </div>
+  <div class="controls wide">
+    <button class="btn primary" id="f2Play">Play</button>
+    <button class="btn" id="f2Restart">Restart</button>
+    <label class="rng">Bump 1 centre <input type="range" id="f2c1" min="-1.2" max="1.2" step="0.05" value="0.6"><output id="f2c1o">0.60</output></label>
+    <label class="rng">Bump 2 centre <input type="range" id="f2c2" min="-1.2" max="1.2" step="0.05" value="-0.6"><output id="f2c2o">−0.60</output></label>
+    <button class="btn" id="f2Centre">Centre both</button>
+    <label class="sel">Input dim <select id="f2n"><option>4</option><option selected>8</option><option>16</option></select></label>
+    <span class="clock" id="f2Clock">step 0</span>
+  </div>
+  <div class="grid f2">
+    <figure class="panel big"><figcaption>The plane of the two bump directions \(x_1, x_2\)</figcaption><div class="fig tall"><canvas id="f2Plane"></canvas></div>
+      <p class="key"><span><i class="kd pos"></i><i class="kd neg"></i>sample, by sign of demand (darker: larger)</span><span><i class="kl att"></i>gate attractor, with its mixing angle</span><span><i class="kl thin"></i>neuron gate (darker: more weight in the plane)</span><span><i class="k-ink">→</i>on a gate: the side where it is on</span><span><i class="k-ink">➜</i>from the origin: demand's mean slope</span><span><i class="kl dash grey"></i>pure directions</span></p></figure>
+    <figure class="panel"><figcaption>Mixing angle of each attractor (0° pure, 45° equal parts)</figcaption><div class="fig"><canvas id="f2Bars"></canvas></div>
+      <p class="key"><span><i class="kb pos"></i>attractor of \(+\phi\) (for \(v&gt;0\))</span><span><i class="kb neg"></i>of \(-\phi\) (for \(v&lt;0\))</span><span><i class="kl dash grey"></i>a random direction (22.5°)</span></p></figure>
+    <figure class="panel"><figcaption>Over training: neurons' weight in the plane, and mixing</figcaption><div class="fig"><canvas id="f2Hist"></canvas></div>
+      <p class="key"><span><i class="kl ink"></i>neurons' weight in the plane (left axis)</span><span><i class="kl gold"></i>attractor mixing angle (right axis)</span><span><i class="kl dash grey"></i>neuron mixing angle</span></p></figure>
+  </div>
+  <div class="cols notes">
+    <div>
+      <h3>How to use it</h3>
+      <ul class="how">
+        <li>Before pressing play, move the bump centres. The attractors of the initial demand update at once. Press <b>Centre both</b> and they snap onto the axes.</li>
+        <li>Attractors lean toward the mean-slope arrow.</li>
+        <li>Press play to train a width-32 network on the 8-dimensional data. Neurons start mostly outside the plane (faint) and darken as they rotate into it.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Why a mean slope mixes</h3>
+      <p>For an additive demand \(q(x)=\sum_k h_k(P_k^\top x)\) with Gaussian inputs, the potential gains \(p\,a_k^\top\omega_k\) from tilting a gate by \(\omega_k\) toward component \(k\). Here \(p\) is the fraction of data the gate admits and \(a_k=\mathbb E[\nabla h_k]\) is the mean slope. At a maximum the tilt costs only \(\tfrac{\mu}{2}\|\omega_k\|^2\), so a first-order gain always wins and the attractor leaks</p>
+      <div class="eq">\[\omega_k\approx \frac{p}{\mu}\,a_k .\]</div>
+      <p>This is polysemanticity without the capacity pressure of superposition. Mixing belongs to the demand, so it changes as the demand does. Here, once training has fitted the mean slopes, the attractors of what is left become nearly pure and the neurons specialise: watch the gold curve fall. The paper measures mixing on the initial and readout-phase demands, where it is strongest.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="geometry">
+  <div class="fhead">
+    <span class="tag">Finding 3</span>
+    <h2>The attractors decide whether a hidden representation is straight, bent, or a ring</h2>
+    <p>Inputs lie near a curve in 16 dimensions and the target depends only on the position \(t\) along it. On a straight curve every gate is a half-line, so every neuron is a ramp and the representation stays nearly straight. On a curved input a gate can cut out a window. A demand with lobes in the middle pulls neurons onto windows centred on those lobes, and windows that tile the curve bend the representation into a loop.</p>
+  </div>
+  <div class="controls wide">
+    <button class="btn primary" id="f3Play">Play</button>
+    <button class="btn" id="f3Restart">Restart</button>
+    <label class="rng">Curve turns <input type="range" id="f3deg" min="0" max="324" step="18" value="324"><output id="f3dego">324°</output></label>
+    <label class="sel">Target <select id="f3Target"><option value="wave">Periodic, k lobes</option><option value="bumps">Two bumps</option><option value="ramp">Monotone y = t</option></select></label>
+    <label class="rng" id="f3kWrap">Lobes k <input type="range" id="f3k" min="1" max="6" step="1" value="4"><output id="f3ko">4</output></label>
+    <span class="clock" id="f3Clock">step 0</span>
+  </div>
+  <div class="presets">
+    <span>Try:</span>
+    <button class="chip" data-p="324,wave,4">Ring</button>
+    <button class="chip" data-p="324,ramp,1">Arc, monotone target</button>
+    <button class="chip" data-p="324,bumps,1">Hairpin</button>
+    <button class="chip" data-p="0,wave,4">Line, same sine</button>
+    <button class="chip" data-p="180,wave,2">Half circle, 2 lobes</button>
+  </div>
+  <div class="grid f3">
+    <figure class="panel"><figcaption>Input plane: samples coloured by \(t\), gates by shape</figcaption><div class="fig"><canvas id="f3In"></canvas></div></figure>
+    <figure class="panel"><figcaption>Tuning curves \(h_j(t)\) along the curve, normalized</figcaption><div class="fig"><canvas id="f3Tune"></canvas></div></figure>
+    <figure class="panel"><figcaption>Representation of \(t\): top two principal components</figcaption><div class="fig"><canvas id="f3Rep"></canvas></div></figure>
+  </div>
+  <div class="stats" id="f3Stats"></div>
+  <div class="cols notes">
+    <div>
+      <h3>How to use it</h3>
+      <ul class="how">
+        <li>Start with <b>Ring</b> and press play. Windows (carmine) appear on the lobes, and the representation closes up.</li>
+        <li>Drag <b>Curve turns</b> to 0° and restart: the same sine now gives only ramps (blue), and the representation straightens.</li>
+        <li>Step 0 is already bent: random features follow the input curve. Watch the first few hundred steps flatten it, then the target take over.</li>
+        <li>Linearity is 1 for a straight line. PR, the participation ratio, counts the effective number of dimensions the representation uses.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Why the input curve matters</h3>
+      <p>Along the curve, neuron \(j\) is on where \(s_j(t)=u_j^\top\bar x(t)>0\). On a line \(s_j(t)=\alpha t+\beta\), so the gate is \(t&gt;c\) or \(t&lt;c\): a ramp, whatever the target. On an arc of radius \(R\),</p>
+      <div class="eq">\[s_j(t)=A\cos(t/R-\psi)+\beta,\]</div>
+      <p>whose positive set can be an interval inside the range: a window. An interior attractor points at the demand-weighted mean of what it admits, so a window settles on a lobe of its neuron's sign. In the paper, windows carry 11% of the weight for \(y=t\), 32% for two bumps and 76% for \(\sin\pi t\) on the nearly closed arc, and none on the line.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="cols">
+    <div>
+      <h2>Summary</h2>
+      <ul class="concl">
+        <li><a href="#mechanism"><b>Core mechanism: gate attractors.</b></a> Gradient descent turns each neuron's gate to take in more positive demand and less negative demand, so gates climb a potential and settle at its local maxima, the gate attractors.</li>
+        <li><a href="#diversity"><b>Finding 1: Attractors drive the diversity and duplication of neurons.</b></a> One demand has multiple attractors, so neurons reach different gates and the layer stays diverse. However, neurons that reach the same attractor become near-duplicates.</li>
+        <li><a href="#purity"><b>Finding 2: Attractors can mix components and neurons are polysemantic.</b></a> A target that is a sum of two clean components can have a single attractor that mixes both directions, so the learned neurons all mix them too, although the layer has room for one neuron per component.</li>
+        <li><a href="#geometry"><b>Finding 3: Attractors help understand the geometry of representation.</b></a> A monotone target pulls neurons to one-sided ramps and gives a nearly straight representation; a periodic target pulls them to windows and gives a ring.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Cite</h3>
+      <pre id="bib">@article{qu2026gate,
+  title  = {Neuron Gate Attractor: How Gradient Drives the
+            Formation and Representation of Neurons in One Layer},
+  author = {Qu, Guannan},
+  year   = {2026}
+}</pre>
+      <button class="btn" id="copyBib">Copy BibTeX</button>
+    </div>
+  </div>
+</footer>
+
+<div id="err" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/plot.js"></script>
+<script src="js/sims.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

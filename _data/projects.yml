@@ -7,6 +7,16 @@
 #   funding:  funding / sponsor note (optional, Markdown allowed)
 #   image:    filename under /images/ (optional)
 
+- title: "Gradient Mechanics"
+  subtitle: "How gradient drives the formation and representation of neurons"
+  url: /gradient-mechanics/gate-attractors/
+  image: gradient-mechanics.jpg
+  summary: >-
+    Gradient descent drives each neuron of a ReLU layer to a gate attractor.
+    These attractors explain why neurons are diverse yet duplicated, why they
+    mix directions (polysemanticity), and why a hidden representation comes
+    out straight or as a ring. With live in-browser training demos.
+
 - title: "Representational Effective Theory (RET)"
   subtitle: "Scalable Interpretability, Oversight, and Control of AI Agents"
   url: https://ustaomeroglu.github.io/RET/
