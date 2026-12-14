@@ -12,7 +12,7 @@ redirect_from:
 
 I am broadly interested in machine learning, decision making, and control. My recent interest focuses on developing *fundamental principles and scientific understandings of GenAI* for interpretability, safety, and scalability. For a taste of this line of work, see [here](https://ustaomeroglu.github.io/RET/). I have also been interested in the interplay between learning and control, developing theories that make machine learning applicable in control of real-world large scale engineering systems. See [here](/structure_exploiting_rl/) for example projects. 
 
-My work has been supported by multiple NSF grants, Air Force Office of Scientific Research, Amazon, Jane Street, C3 AI Institute, MFI, PITA (through a Bosch collaboration), Cylab, among others. My work has been recognized with an CAREER Award, AFOSR YIP, and multiple best (student) paper awards or finalists, including ECC 2026, ICRA 2025, AAAI 2025 Workshop on Multi-Agent AI in the Real World, IEEE Transactions on Smart Grid, among others.
+My work has been supported by multiple NSF grants, Air Force Office of Scientific Research, Army Super Intelligence Center (formerly AI2C), NVIDIA, Amazon, Jane Street, C3 AI Institute, MFI, PITA (through a Bosch collaboration), Cylab, among others. My work has been recognized with an CAREER Award, AFOSR YIP, and multiple best (student) paper awards or finalists, including ECC 2026, ICRA 2025, AAAI 2025 Workshop on Multi-Agent AI in the Real World, IEEE Transactions on Smart Grid, among others.
 
 My CV can be found [here](https://drive.google.com/file/d/192wcvLPl9j6o95qUweFfsY1lpSsUQjcs/view?usp=sharing) (updated in Aug 2026).
 
@@ -51,6 +51,14 @@ My CV can be found [here](https://drive.google.com/file/d/192wcvLPl9j6o95qUweFfs
 </style>
 
 <table class="updates-table" style="width:100%; border-collapse:collapse; font-size:1em; line-height:1.45;">
+  <tr>
+    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Dec 2026</td>
+    <td style="padding:0.2rem 0;"><span class="update-tag tag-award">Award</span> Received an award from <strong>NVIDIA Academic Grant Program</strong> </td>
+  </tr>
+  <tr>
+    <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Dec 2026</td>
+    <td style="padding:0.2rem 0;"><span class="update-tag tag-grant">Grant</span> Received a basic reward award from <strong>Army Super Intelligence Center</strong> </td>
+  </tr>
   <tr>
     <td style="width:120px; padding:0.2rem 0.4rem 0.2rem 0; font-weight:700; color:#2a5ca8; vertical-align:top;">Nov 2026</td>
     <td style="padding:0.2rem 0;"><span class="update-tag tag-paper">Paper</span><a href="https://arxiv.org/abs/2611.37159">Paper</a> on <strong>proactive monitoring and mitigation of reward hacking</strong> in recursively improving AI, using our Representational Effective Theory (RET) to detect, localize, and steer away from reward hacking; see the <a href="https://ustaomeroglu.github.io/RET/reward-hacking.html">project website</a>.</td>
