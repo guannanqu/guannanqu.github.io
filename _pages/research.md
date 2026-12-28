@@ -46,6 +46,20 @@ author_profile: true
   .research-details[open] > summary {
     margin-bottom: 0.2em;
   }
+  /* Paper lists: keep bullets inside the text margin */
+  .research-heading ~ ul,
+  .research-details ul {
+    margin: 0.4em 0 1.2em;
+    padding-left: 1.3em;
+  }
+  .research-heading ~ ul li,
+  .research-details ul li {
+    margin-bottom: 0.45em;
+    line-height: 1.5;
+  }
+  .research-heading ~ p {
+    margin-bottom: 0.7em;
+  }
   /* Dark mode: gold accent to match the site theme */
   html[data-theme="dark"] .research-heading {
     border-bottom-color: rgba(216, 181, 104, 0.25);
@@ -55,19 +69,62 @@ author_profile: true
   }
 </style>
 
-### Interpretability of LLMs
-{: .research-heading}
+My group studies how to make AI systems reliable, safe, and well understood. We work on three connected directions, bringing ideas from control, optimization, and reinforcement learning to modern AI. For a full list of papers, see [Publications](/publications/).
 
-<details class="research-details" markdown="1">
-<summary>Click to see details and papers in this topic</summary>
+{% include research-diagram.html %}
 
-While LLMs have show impressive capabilities, the internal mechanisms that give rise to such capabilities are still largely a mystery. Fascinated by such mystery, our group has been developing new interpretability tools and algorithms towards better scientific understandings of internal mechanisms of LLMs.
+## Reliable and Controllable Agentic AI
+{: #agentic-ai .research-heading}
 
+AI agents act over long horizons, in uncertain environments, and alongside other agents. We aim to make them reliable, safe, and controllable. Drawing on our background in control and reinforcement learning, we ask: Does an agent perform with low regret? Does it satisfy safety constraints? Does it stay on its goal under disturbances, including adversarial ones? Can it be steered and corrected when something goes wrong? How do many agents work together reliably when each one sees only part of the picture?
+
+**Foundations: multi-agent systems**
+
+- Alex DeWeese, Jiaoyang Li, Guannan Qu, [A Theoretical Framework for Parallel Lifelong MAPF Using Group Decentralized Planning](https://arxiv.org/abs/2608.17928), arXiv preprint arXiv:2608.17928, 2026.
+- Ziyi Zhang, Xiyu Deng, Guannan Qu, Yorie Nakahira, [UAVGENT: A Language-Guided Distributed Control Framework](https://arxiv.org/abs/2602.13212), arXiv preprint arXiv:2602.13212, 2026.
+- Vidur Sinha, Muhammed Ustaomeroglu, Guannan Qu, [Transformer-Based Multi-Agent Reinforcement Learning for Networked Systems with Long-Range Interactions](https://arxiv.org/abs/2511.13103), ECC 2026 (**Best Student Paper Award**).
+- Emile Anand, Ishani Karmarkar, Guannan Qu, [Mean-field Sampling for Cooperative Multi-Agent Reinforcement Learning](https://openreview.net/pdf?id=CTsdZ3j6dR), NeurIPS 2025 (**Spotlight**).
+- Alex DeWeese, Guannan Qu, [Thinking Beyond Visibility: A Near-Optimal Policy Framework for Locally Interdependent Multi-Agent MDPs](https://arxiv.org/abs/2506.04215), arXiv preprint arXiv:2506.04215, 2025.
+- Alex DeWeese, Guannan Qu, [Locally Interdependent Multi-Agent MDP: Theoretical Framework for Decentralized Agents with Dynamic Dependencies](https://arxiv.org/abs/2406.06823), ICML 2024.
+
+**Foundations: regret, stability, and robustness**
+
+- Ziyi Zhang, Yorie Nakahira, Guannan Qu, [Stabilizing LTI Systems under Partial Observability: Sample Complexity and Fundamental Limits](https://openreview.net/pdf?id=KwHsZJatB8), NeurIPS 2025.
+- Ziyi Zhang, Yorie Nakahira, Guannan Qu, [Predictive Control and Regret Analysis of Non-Stationary MDP with Look-ahead Information](https://arxiv.org/abs/2409.08434), TMLR 2025.
+- Yiheng Lin, Yang Hu, Guannan Qu, Tongxin Li, Adam Wierman, [Bounded-regret MPC via perturbation analysis: prediction error, constraints, and nonlinearity](https://arxiv.org/abs/2210.12312), NeurIPS 2022.
+- Tongxin Li, Ruixiao Yang, Guannan Qu, Guanya Shi, Chenkai Yu, Adam Wierman, Steven Low, [Robustness and Consistency in Linear Quadratic Control with Predictions](https://arxiv.org/pdf/2106.09659.pdf), ACM SIGMETRICS 2022.
+
+## AI Safety and Interpretability
+{: #ai-safety .research-heading}
+
+We study both how unsafe behaviors arise during training and how to detect them in trained models. We read a model's internal activations to monitor behaviors such as reward hacking and alignment faking. We also study how training forms these behaviors, when it generalizes in unintended ways, and how to design training methods that prevent this.
+
+**Understanding and monitoring trained models**
+
+- Muhammed Ustaomeroglu, Guannan Qu, [Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory](https://arxiv.org/abs/2611.37159), arXiv preprint arXiv:2611.37159, 2026. ([project website](https://ustaomeroglu.github.io/RET/reward-hacking.html))
 - Muhammed Ustaomeroglu, Guannan Qu, [Understanding, Predicting, and Steering LLM Behavior via Representational Effective Theory](https://arxiv.org/abs/2605.09294), arXiv preprint arXiv:2605.09294, 2026. ([project website](https://ustaomeroglu.github.io/RET/))
-- Baris Askin, Muhammed Ustaomeroglu, Anupam Nayak, Gauri Joshi, Guannan Qu, Carlee Joe-Wong, [Emergent and Subliminal Misalignment Through the Lens of Data-Mediated Transfer](https://arxiv.org/abs/2605.12798), arXiv preprint arXiv:2605.12798, 2026.
-- Muhammed Ustaomeroglu, Guannan Qu, [BLOCK-EM: Preventing Emergent Misalignment by Blocking Causal Features](https://arxiv.org/abs/2602.00767), ICML 2026.
 - Muhammed Ustaomeroglu, Baris Askin, Gauri Joshi, Carlee Joe-Wong, Guannan Qu, [Internal Planning in Language Models: Characterizing Horizon and Branch Awareness](https://openreview.net/pdf?id=dqGWQdFdTC), ICLR 2026.
-</details>
+
+**How training creates or prevents unsafe behavior**
+
+- Baris Askin, Muhammed Ustaomeroglu, Anupam Nayak, Gauri Joshi, Guannan Qu, Carlee Joe-Wong, [Emergent Misalignment as Data-Mediated Transfer](https://arxiv.org/abs/2605.12798), NeurIPS 2026.
+- Muhammed Ustaomeroglu, Guannan Qu, [BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking](https://arxiv.org/abs/2602.00767), ICML 2026.
+- Muhammed Ustaomeroglu, Ziyue Xu, Hanshen Xiao, Peter Cnudde, Guannan Qu, Holger R. Roth, [TRAP: Understanding and Mitigating Privacy Memorization in Language Models](https://arxiv.org/abs/2609.32293), arXiv preprint arXiv:2609.32293, 2026.
+
+## Optimization and Learning Dynamics
+{: #learning-dynamics .research-heading}
+
+We study how gradient-based training turns data into features, starting from individual neurons. We ask why neurons specialize or become redundant, how the optimizer shapes what is learned, and how to design better optimizers. These questions also underpin our safety work, where we study how training creates or prevents specific behaviors in large language models.
+
+- [Gradient Mechanics](/gradient-mechanics/gate-attractors/): how gradient descent drives the formation and representation of neurons, with live training demos in the browser (project website).
+- Euijin Hong, Guannan Qu, [Activation-Keyed Momentum: An Anisotropic Momentum Update via the Delta Rule](https://arxiv.org/abs/2608.19491), NeurIPS 2026. ([project website](https://euijinh.github.io/posts/2026/ak-momentum/))
+- Alex DeWeese, Guannan Qu, [Revisiting Policy Gradients for Restricted Policy Classes: Escaping Myopic Local Optima with k-Step Policy Gradients](https://arxiv.org/abs/2605.10909), arXiv preprint arXiv:2605.10909, 2026.
+- Muhammed Ustaomeroglu, Guannan Qu, [A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization](https://arxiv.org/abs/2506.06179), ICML 2025.
+
+## Archived Research
+{: #archived-research .research-heading}
+
+These are earlier lines of work in control, reinforcement learning, optimization, and power systems. Many of the ideas carry over to our current directions.
 
 ### Sampling-based Control
 {: .research-heading}

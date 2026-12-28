@@ -10,9 +10,13 @@ redirect_from:
 <span style="font-size:1.2em;">**Guannan Qu**</span>  
 
 
-I am broadly interested in machine learning, decision making, and control. My recent interest focuses on developing *fundamental principles and scientific understandings of GenAI* for interpretability, safety, and scalability. For a taste of this line of work, see [here](https://ustaomeroglu.github.io/RET/). I have also been interested in the interplay between learning and control, developing theories that make machine learning applicable in control of real-world large scale engineering systems. See [here](/structure_exploiting_rl/) for example projects. 
+My group studies how to make AI systems reliable, safe, and well understood. We work on three connected directions:
 
-My work has been supported by multiple NSF grants, Air Force Office of Scientific Research, Army Super Intelligence Center (formerly AI2C), NVIDIA, Amazon, Jane Street, C3 AI Institute, MFI, PITA (through a Bosch collaboration), Cylab, among others. My work has been recognized with an CAREER Award, AFOSR YIP, and multiple best (student) paper awards or finalists, including ECC 2026, ICRA 2025, AAAI 2025 Workshop on Multi-Agent AI in the Real World, IEEE Transactions on Smart Grid, among others.
+{% include research-diagram.html %}
+
+The above research brings many of our expertise in control, optimization, and reinforcement learning into modern AI. This builds on my earlier work on learning and control for large-scale/safety-critical systems (see [example projects](/structure_exploiting_rl/)).
+
+My work has been supported by multiple NSF grants, Air Force Office of Scientific Research, Army Super Intelligence Center (formerly AI2C), NVIDIA, Amazon, Jane Street, C3 AI Institute, MFI, PITA (through a Bosch collaboration), Cylab, among others. My work has been recognized with an CAREER Award, AFOSR YIP, NVIDIA Academic Grant Program, and multiple best (student) paper awards or finalists, including ECC 2026, ICRA 2025, AAAI 2025 Workshop on Multi-Agent AI in the Real World, IEEE Transactions on Smart Grid, among others.
 
 My CV can be found [here](https://drive.google.com/file/d/192wcvLPl9j6o95qUweFfsY1lpSsUQjcs/view?usp=sharing) (updated in Aug 2026).
 
